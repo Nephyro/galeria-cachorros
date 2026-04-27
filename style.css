@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: white;
+    min-height: 100vh;
+}
+
+.container-buscar {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 24px;
+}
+
+.container-buscar {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 32px;
+}
+
+/* 🔎 INPUT ESTILIZADO */
+.container-buscar input {
+    width: 420px;
+    padding: 14px 18px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    outline: none;
+    background: #1f1f1f;
+    color: white;
+    transition: 0.3s;
+}
+
+/* efeito ao clicar */
+.container-buscar input:focus {
+    border-color: #ff6b6b;
+    box-shadow: 0 0 10px #ff6b6b55;
+}
+
+/* placeholder mais suave */
+.container-buscar input::placeholder {
+    color: #aaa;
+}
+
+/* 🔘 BOTÃO ESTILIZADO */
+.container-buscar button {
+    padding: 14px 22px;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff6b6b, #ff3b3b);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+/* hover animado */
+.container-buscar button:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 20px #ff3b3b55;
+}
+
+/* clique */
+.container-buscar button:active {
+    transform: scale(0.95);
+}
+
+.container-galeria {
+    column-count: 5;
+    column-gap: 16px;
+    padding: 16px;
+
+    max-width: 1500px;   
+    margin: 0 auto;      
+}
+
+.foto {
+    width: 100%;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.foto:hover {
+    transform: scale(1.03);
+    filter: brightness(1.1);
+}
+
+/* fundo escuro */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* imagem grande */
+#imagem-modal {
+    max-width: 95%;
+    max-height: 95%;
+    border-radius: 12px;
+}
+
+/* botão fechar */
+#fechar {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
